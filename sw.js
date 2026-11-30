@@ -1,5 +1,5 @@
-/* InvoLens service worker — bản d81c4ca132 */
-const SHELL='involens-shell-d81c4ca132',LIB='involens-lib-2564ef92e9';
+/* InvoLens service worker — bản 6f6d128b7d */
+const SHELL='involens-shell-6f6d128b7d',LIB='involens-lib-2564ef92e9';
 const SHELL_FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL).then(c=>c.addAll(SHELL_FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==SHELL&&k!==LIB).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
