@@ -2,7 +2,8 @@
 
 Trích xuất hóa đơn điện tử (XML, ZIP), PDF có lớp chữ, PDF scan và ảnh chụp (OCR tiếng Việt) sang Excel, kèm sheet ImportEBill.
 
-**Dùng ngay:** https://tekatoji4u.github.io/InvoLens/
+**Dùng ngay:** https://tekatoji4u.github.io/InvoLens/  
+**Bản trên Vercel:** https://involens-danghh.vercel.app/
 
 - Mọi bước đọc, OCR và xuất Excel chạy trong trình duyệt; hóa đơn không được gửi lên máy chủ nào.
 - Lần đầu đọc PDF/ảnh, trang tải thư viện PDF.js và mô hình OCR (khoảng 10 MB), sau đó dùng được cả khi mất mạng.
